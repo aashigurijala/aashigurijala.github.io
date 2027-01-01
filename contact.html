@@ -23,6 +23,16 @@ description: Write to Aashi Gurijala, author of the Nakshatra series. Send fan m
 </form>
 {% endif %}<p class="empty">Personal: <a href="mailto:aashi.gurijala@gmail.com">aashi.gurijala@gmail.com</a><br>
 UC College of Medicine: <a href="mailto:gurijaai@mail.uc.edu">gurijaai@mail.uc.edu</a></p>
+{% if site.preview or site.buttondown != "" %}<div class="signup" id="stay">
+<h2>Stay in Touch!</h2>
+<p>Join my newsletter, Nakshatra Rising, for news about the series, new pieces and the presale launch.</p>
+<form action="https://buttondown.com/api/emails/embed-subscribe/{{ site.buttondown }}" method="post" target="_blank">
+<label for="semail">Your email</label>
+<div><input id="semail" type="email" name="email" maxlength="200" autocomplete="email" required><button class="btn" style="margin:0">Sign me up</button></div>
+<p class="fine">You’ll get an email asking you to confirm. You can unsubscribe at any time. If you’re under 13, please ask a parent or guardian to sign up for you.</p>
+<p class="say2" role="status"></p>
+</form>
+</div>{% endif %}
 </section>
 <section class="band deep">
 <h2 class="silver">Find me</h2>
