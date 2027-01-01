@@ -1,0 +1,119 @@
+# Every word on the Glossary page. Copy a line to add a new one.
+# word, script (leave "" if none), say (how to say it), means, books
+- id: nakshatra-words
+  title: "Born in Nakshatra"
+  intro: "Some of these words I invented. Others I borrowed and made my own."
+  words:
+    - {lang: hi, word: "Aastrah", script: "", say: "AAS-trah", means: "A spell: a series of words, known or newly created, that lets a Ksatria channel and direct their magic.", books: "Star Crossed and Star Burst"}
+    - {lang: hi, word: "Astral magic", script: "", say: "", means: "The power of the stars themselves. Legends speak of an Astria strong enough to wield it.", books: "Star Burst"}
+    - {lang: hi, word: "Astria", script: "", say: "AS-tree-uh", means: "A Ksatria/warrior of light and stars, descended from Estella. Commander of the Phoenix StarBolt, which controls both lightning and creation.", books: "Star Crossed and Star Burst"}
+    - {lang: hi, word: "The Awakening", script: "", say: "", means: "The event that activates the dormant powers of a new Ksatria. It was foretold long ago and arrives with a storm.", books: "Star Crossed and Star Burst"}
+    - {lang: hi, word: "The Book of Astria", script: "", say: "", means: "A historical artifact with all the known facts, past and powers of the Astria.", books: "Star Crossed and Star Burst"}
+    - {lang: hi, word: "The Book of Lunasteria", script: "", say: "", means: "A historical artifact with all the known facts, past and powers of the Lunasteria.", books: "Star Crossed and Star Burst"}
+    - {lang: hi, word: "Celestial", script: "", say: "", means: "One of the three gods who hold the universe in balance: Estella, Lunix and Vormir. They are inspired by Brahma, Shiva and Vishnu.", books: "Star Crossed"}
+    - {lang: hi, word: "Code Black", script: "", say: "", means: "The emergency signal the city uses to warn people of a magical attack.", books: "Star Crossed and Star Burst"}
+    - {lang: hi, word: "Dragon AstroBlaze", script: "", say: "", means: "The fire of Lunix and the essence of destruction, passed down to every Lunasteria. It is also called the Eclipsed Flame, and its weapons are a pair of daggers called sais.", books: "Star Crossed and Star Burst"}
+    - {lang: hi, word: "Estella Astradion", script: "", say: "eh-STEL-uh uh-STRAY-dee-on", means: "Celestial of the Stars and Creation, inspired by Brahma, the Hindu God of Creation. One of the two Gods of Light, Estella keeps order among the stars and is the source of every Astria’s power. Takes the form of a phoenix.", books: "Star Crossed and Star Burst"}
+    - {lang: hi, word: "Gurus", script: "गुरु", say: "GOO-roos", means: "The Hindi word for teachers, and especially for mentors who guide a student’s growth.", books: "Star Burst"}
+    - {lang: hi, word: "Kalirakshas", script: "", say: "KAA-lee-RAAK-shus", means: "An avatar of darkness, created when Kali extends his power into another living thing. The name combines his own with Rakshas, the shape-shifting demons of Hindu mythology.", books: "Star Crossed and Star Burst"}
+    - {lang: hi, word: "Ksatria", script: "क्षत्रिय", say: "KSHUH-tree-yah", means: "A warrior of light, given the power of a Celestial to protect the balance of the universe. There are only ever two at a time, one Astria and one Lunasteria. The name comes from the Sanskrit word for warrior.", books: "Star Crossed and Star Burst"}
+    - {lang: hi, word: "Lunasteria", script: "", say: "loo-nuh-STEER-ee-uh", means: "A Ksatria/warrior of light, moons and satellites, descended from Lunix. Commander of the Dragon AstroBlaze, which controls both fire and destruction.", books: "Star Crossed and Star Burst"}
+    - {lang: hi, word: "Lunix Asterdion", script: "", say: "LOO-niks uh-STER-dee-on", means: "Celestial of Satellites and Destruction, inspired by Shiva, the Hindu God of Destruction. One of the two Gods of Light, Lunix keeps order among the moons and other satellites and is the source of every Lunasteria’s power. Takes the form of a dragon.", books: "Star Crossed and Star Burst"}
+    - {lang: hi, word: "Mark of the Dragon", script: "", say: "", means: "The dark mark that runs vertically through one eye of every Lunasteria, just as it does on Lunix himself.", books: "Star Burst"}
+    - {lang: hi, word: "Odigos", script: "", say: "oh-dee-GOHS", means: "A spirit created by a Celestial to guide a new Ksatria as they learn to use their powers. The name comes from the Greek word for guide.", books: "Star Crossed and Star Burst"}
+    - {lang: hi, word: "Pattharis", script: "", say: "PUT-thuh-rees", means: "The Rastrah, or amplifier, of Lunix. It can multiply the power of a Lunasteria.", books: "Star Crossed and Star Burst"}
+    - {lang: hi, word: "Phoenaum", script: "", say: "FEE-nawm", means: "The Aastrah Jade uses for creation. It channels her magic so she can make objects out of thin air.", books: "Star Burst"}
+    - {lang: hi, word: "Phoenix StarBolt", script: "", say: "", means: "The lightning of Estella and the essence of creation, passed down to every Astria. Its weapon is shaped like a bolt of lightning.", books: "Star Crossed and Star Burst"}
+    - {lang: hi, word: "The Prophecy", script: "", say: "", means: "An ancient warning from the gods about the Ksatria and the battle between light and dark.", books: "Star Crossed and Star Burst"}
+    - {lang: hi, word: "Rastrah", script: "", say: "RAAS-trah", means: "An amplifier, and the rarest kind of Sastrah. It draws power from outside sources to multiply the magic of the one who wields it.", books: "Star Crossed and Star Burst"}
+    - {lang: hi, word: "Ravage", script: "", say: "", means: "One of Axel’s spells. It calls on the destructive force of the Dragon AstroBlaze.", books: "Star Crossed and Star Burst"}
+    - {lang: hi, word: "Sastrah", script: "", say: "SHAAS-trah", means: "A mystical artifact used to concentrate magical power. The rarest kind, called Rastrahs, can amplify it.", books: "Star Crossed and Star Burst"}
+    - {lang: hi, word: "Shaivisa", script: "", say: "SHY-vee-sah", means: "An Aastrah, or spell, connected to the Trishul.", books: "Star Burst"}
+    - {lang: hi, word: "Taratotem", script: "", say: "TAA-rah-toh-tum", means: "The Rastrah, or amplifier, of Estella. It can multiply the power of an Astria.", books: "Star Crossed and Star Burst"}
+    - {lang: hi, word: "Umbria", script: "", say: "UM-bree-uh", means: "A warrior of darkness, descended from Vormir and the counterpart to the Ksatria. An Umbria controls darkness and can extend that power into other living things. Their mark is the wolf.", books: "Star Crossed and Star Burst"}
+    - {lang: hi, word: "Vale ceremony", script: "", say: "", means: "The ritual an Astria performs when they are ready to pass on their powers. It leaves behind a single gem, which finds and chooses the next person who embodies the spirit of Estella.", books: "Star Crossed"}
+    - {lang: hi, word: "Voltage", script: "", say: "", means: "The spell Jade uses most, and the one best known to every Astria. It releases a powerful burst of lightning.", books: "Star Crossed and Star Burst"}
+    - {lang: hi, word: "Vormir Umbradion", script: "", say: "VOR-meer um-BRAY-dee-on", means: "Celestial of Darkness, inspired by Vishnu, the Hindu God of Preservation. Vormir’s darkness balances the light of Estella and Lunix, and it takes all three to hold the universe together.", books: "Star Crossed and Star Burst"}
+    - {lang: hi, word: "Wildfire", script: "", say: "", means: "The first spell Axel learns. It releases a powerful blaze of fire through his sais.", books: "Star Crossed and Star Burst"}
+    - {lang: hi, word: "Wolf Chakra", script: "", say: "", means: "The Rastrah, or amplifier, of Vormir. It is named for the wolf, the mark of the Umbria.", books: "Star Crossed and Star Burst"}
+- id: gods
+  title: "Gods and legends"
+  intro: "The stories I grew up hearing, and the ones Jade and Axel are living."
+  words:
+    - {lang: hi, word: "Arjuna", script: "अर्जुन", say: "AR-joo-nah", means: "A hero of the Mahabharata and its greatest archer, known for his focus. In one story, he wins an impossible contest by hitting the eye of a spinning fish, aiming only by its reflection in the water below.", books: "Star Burst"}
+    - {lang: hi, word: "Asura", script: "असुर", say: "UH-soo-rah", means: "In Hindu mythology, a powerful being, often a demon, at war with the devas. In Star Burst, it is also a name for the creatures of darkness Jade and Axel fight.", books: "Star Burst"}
+    - {lang: hi, word: "Avatar", script: "अवतार", say: "uv-TAAR", means: "The form a god takes to come down to Earth, especially to restore balance. Vishnu is known for having ten.", books: "Star Crossed and Star Burst"}
+    - {lang: hi, word: "Balarama", script: "बलराम", say: "BUH-luh-raa-mah", means: "Krishna’s older brother, known for his great strength. Some traditions count him among the ten avatars of Vishnu.", books: "Star Burst"}
+    - {lang: hi, word: "Bhoomi Devi", script: "भूमि देवी", say: "BHOO-mee DAY-vee", means: "The Hindu goddess of the Earth. When she was dragged to the bottom of the ocean, Vishnu took the form of Varaha to rescue her.", books: "Star Burst"}
+    - {lang: hi, word: "Brahma", script: "ब्रह्मा", say: "BRUH-mah", means: "The Hindu God of Creation, and one of the three great gods alongside Vishnu and Shiva. He is the inspiration for Estella.", books: "Star Crossed and Star Burst"}
+    - {lang: hi, word: "Dasavatara", script: "दशावतार", say: "DUSH-aa-vuh-TAA-rah", means: "The ten main avatars of Vishnu, each one sent to restore balance when the world is in danger. The name joins the Sanskrit words for ten and avatar.", books: "Star Burst"}
+    - {lang: hi, word: "Deva", script: "देव", say: "DAY-vah", means: "A god or divine being in Hindu mythology. In one famous story, the devas and the demons churned the Ocean of Milk together to find the nectar of immortality.", books: "Star Burst"}
+    - {lang: hi, word: "Devi", script: "देवी", say: "DAY-vee", means: "The Sanskrit word for goddess. It is used for the divine feminine as a whole, and as a title of respect after a goddess’s name.", books: "Star Burst"}
+    - {lang: hi, word: "Hiranyakashipu", script: "हिरण्यकशिपु", say: "hih-RUN-yuh-KUH-shih-poo", means: "A demon king who was granted a boon that made him nearly impossible to kill, by man or beast, indoors or outdoors, by day or by night. Vishnu became Narasimha to get around every condition and defeat him.", books: "Star Burst"}
+    - {lang: hi, word: "Kali", script: "काली", say: "KAA-lee", means: "The fierce Hindu goddess of time and destruction, and a form of Shakti. The villain of the series goes by her name.", books: "Star Crossed and Star Burst"}
+    - {lang: hi, word: "Mahabharata", script: "महाभारत", say: "muh-HAA-BHAA-ruh-tah", means: "One of the two great epics of ancient India, along with the Ramayana. It tells the story of a war between two sides of the same royal family.", books: "Star Burst"}
+    - {lang: hi, word: "Rakshas", script: "राक्षस", say: "RAAK-shus", means: "A demon in Hindu mythology, often able to change shape. In Nakshatra, it is the word for the avatars an Umbria creates, and the root of Kalirakshas.", books: "Star Crossed and Star Burst"}
+    - {lang: hi, word: "Saraswati", script: "सरस्वती", say: "SUH-russ-wuh-tee", means: "The Hindu goddess of knowledge, music and art, and the wife of Brahma. In Nakshatra, Estella bears her likeness.", books: "Star Crossed and Star Burst"}
+    - {lang: hi, word: "Shakti", script: "शक्ति", say: "SHUK-tee", means: "The divine feminine power of Hinduism, and the energy that creates and moves the universe. Goddesses such as Kali are seen as forms of it.", books: "Star Burst"}
+    - {lang: hi, word: "Shiva", script: "शिव", say: "SHIH-vah", means: "The Hindu God of Destruction, who carries a trident called the Trishul. His destruction makes way for new creation. He is the inspiration for Lunix.", books: "Star Crossed and Star Burst"}
+    - {lang: hi, word: "Vishnu", script: "विष्णु", say: "VISH-noo", means: "The Hindu God of Preservation, who protects the universe and keeps the balance between good and evil. He is the inspiration for Vormir.", books: "Star Crossed and Star Burst"}
+- id: avatars
+  title: "The ten avatars"
+  intro: "Whenever the world falls out of balance, Vishnu returns to it."
+  words:
+    - {lang: hi, word: "Matsya", script: "मत्स्य", say: "MUT-syah", means: "The fish, and the first avatar of Vishnu. He warned an ancient king of a great flood and guided the king’s ark to safety, saving life on Earth.", books: "Star Burst"}
+    - {lang: hi, word: "Kurma", script: "कूर्म", say: "KOOR-mah", means: "The turtle, and the second avatar of Vishnu. He held up a mountain on his back so the devas and demons could use it to churn the Ocean of Milk.", books: "Star Burst"}
+    - {lang: hi, word: "Varaha", script: "वराह", say: "vuh-RAA-hah", means: "The boar, and the third avatar of Vishnu. He dove to the bottom of the ocean and lifted Bhoomi Devi, the Earth, back to the surface.", books: "Star Burst"}
+    - {lang: hi, word: "Narasimha", script: "नरसिंह", say: "nuh-ruh-SIM-hah", means: "Half man and half lion, and the fourth avatar of Vishnu. He came to defeat the demon king Hiranyakashipu, and he is fierce to all but the faithful.", books: "Star Burst"}
+    - {lang: hi, word: "Vamana", script: "वामन", say: "VAA-muh-nah", means: "The dwarf, and the fifth avatar of Vishnu. He asked a powerful king for only three steps of land, then grew so large that he crossed the universe with them.", books: "Star Crossed and Star Burst"}
+    - {lang: hi, word: "Parashurama", script: "परशुराम", say: "puh-ruh-shoo-RAA-mah", means: "The warrior with the axe, and the sixth avatar of Vishnu. He is known for his anger, which he turned on corrupt warriors and kings.", books: "Star Burst"}
+    - {lang: hi, word: "Rama", script: "राम", say: "RAA-mah", means: "The prince known as the perfect man, and the seventh avatar of Vishnu. He is the hero of the Ramayana, which follows his quest to rescue his wife, Sita.", books: "Star Burst"}
+    - {lang: hi, word: "Krishna", script: "कृष्ण", say: "KRISH-nah", means: "The blue-skinned god of love and compassion, and the eighth avatar of Vishnu. In the Mahabharata, he guides Arjuna through the war.", books: "Star Burst"}
+    - {lang: hi, word: "Buddha", script: "बुद्ध", say: "BOOD-dhah", means: "The enlightened one, who taught peace and compassion and founded Buddhism. Many Hindu traditions count him as the ninth avatar of Vishnu.", books: "Star Burst"}
+    - {lang: hi, word: "Kalki", script: "कल्कि", say: "KUL-kee", means: "The tenth and final avatar of Vishnu. The one who has not come yet, destined to end the age of darkness.", books: "Star Burst"}
+- id: magic
+  title: "Weapons, spells and magic"
+  intro: "Every one of these is older than my books."
+  words:
+    - {lang: hi, word: "Amrit", script: "अमृत", say: "UM-rit", means: "The nectar of immortality. In Hindu mythology, the devas and demons churned the Ocean of Milk to find it.", books: "Star Burst"}
+    - {lang: hi, word: "Brahmastra", script: "ब्रह्मास्त्र", say: "bruh-MAAS-trah", means: "A weapon from Hindu mythology created by Brahma, and the most destructive in the universe. In Nakshatra, it is said to be strong enough to bend history itself.", books: "Star Crossed and Star Burst"}
+    - {lang: hi, word: "Brahmashirsha Astra", script: "ब्रह्मशीर्ष अस्त्र", say: "bruh-muh-SHEER-shah US-trah", means: "In Hindu mythology, an even deadlier form of the Brahmastra, said to be capable of total annihilation.", books: "Star Burst"}
+    - {lang: hi, word: "Chakra", script: "चक्र", say: "CHUK-rah", means: "The Sanskrit word for wheel or disk. It can mean a spinning weapon, like the one Vishnu carries, or one of the centers of energy in the body.", books: "Star Crossed and Star Burst"}
+    - {lang: hi, word: "Dhuni", script: "धूनी", say: "DHOO-nee", means: "A sacred fire, kept burning in many Hindu temples as a symbol of hope and light. In Nakshatra, it is the eternal flame Lunix lit when the Earth was born, and a Lunasteria’s power burns as long as it does.", books: "Star Crossed and Star Burst"}
+    - {lang: hi, word: "Jadoo ke Gun", script: "जादू के गुण", say: "JAA-doo kay goon", means: "Hindi for “the principles of magic.” It is the title of a section in The Book of Lunasteria that explains how magic works.", books: "Star Crossed"}
+    - {lang: hi, word: "Kaumodaki", script: "कौमोदकी", say: "kow-MOH-duh-kee", means: "The mace of Vishnu, also carried by Krishna. It is one of the four objects he is most often shown holding, along with the conch, the disk and the lotus.", books: "Star Burst"}
+    - {lang: hi, word: "Mrit Sanjeevani", script: "मृत संजीवनी", say: "mrit sun-JEE-vuh-nee", means: "In Hindu mythology, the sacred knowledge of bringing the dead back to life.", books: "Star Burst"}
+    - {lang: hi, word: "Nandaka", script: "नन्दक", say: "NUN-duh-kah", means: "The sword of Vishnu, also carried by Krishna.", books: "Star Burst"}
+    - {lang: hi, word: "Om Namah Shivaya", script: "ॐ नमः शिवाय", say: "ohm nuh-MUH shih-VAA-yah", means: "A sacred Hindu chant that means “I bow to Shiva.” It is repeated in prayer and meditation by people devoted to him.", books: "Star Burst"}
+    - {lang: hi, word: "Shankha", script: "शङ्ख", say: "SHUN-khah", means: "A conch shell, blown like a horn in Hindu prayer and before battle. It is one of the sacred objects Vishnu carries.", books: "Star Burst"}
+    - {lang: hi, word: "Sudarshana", script: "सुदर्शन", say: "soo-DUR-shuh-nah", means: "The spinning, sharp-edged disk of Vishnu, also carried by Krishna. In Hindu mythology, it never misses its target and always returns to his hand.", books: "Star Burst"}
+    - {lang: hi, word: "Trishul", script: "त्रिशूल", say: "trih-SHOOL", means: "The trident of Shiva, and one of the best-known weapons in Hindu mythology. In Nakshatra, it is a powerful Sastrah that belongs to Lunix.", books: "Star Burst"}
+- id: heart
+  title: "Home and heart"
+  intro: "The words Jade hears at home."
+  words:
+    - {lang: hi, word: "Amar Chitra Katha", script: "अमर चित्र कथा", say: "UH-mur CHIT-rah KUH-thaa", means: "A long-running series of Indian comic books that retells mythology, history and folklore for children. Jade’s mom grew up reading them in India.", books: "Star Crossed"}
+    - {lang: hi, word: "Beta", script: "बेटा", say: "BAY-taa", means: "Hindi for child or son, used lovingly by parents and elders for boys and girls of any age.", books: "Star Crossed and Star Burst"}
+    - {lang: te, word: "Chutney", script: "చట్నీ", say: "CHUT-nee", means: "A sauce or spread made from ingredients such as coconut, herbs, fruit and spices. It is often served with dosa.", books: "Star Crossed"}
+    - {lang: te, word: "Dosa", script: "దోశ", say: "DOH-shah", means: "A thin, crisp crepe made from a fermented batter of rice and lentils. It comes from South India and is often eaten for breakfast.", books: "Star Crossed"}
+    - {lang: hi, word: "Gudiya", script: "गुड़िया", say: "GOO-ree-yah", means: "Hindi for doll. It is a loving nickname for a daughter or a young girl, and one Jade’s mom uses for her.", books: "Star Burst"}
+    - {lang: hi, word: "Holi", script: "होली", say: "HOH-lee", means: "The Hindu festival of colors, which celebrates the arrival of spring and the victory of good over evil. People celebrate by covering each other in colored powder and water.", books: "Star Burst"}
+    - {lang: hi, word: "Ishq", script: "इश्क़", say: "ishk", means: "Deep, passionate love. It is also Jade’s last name.", books: "Star Crossed and Star Burst"}
+    - {lang: hi, word: "Kismet", script: "क़िस्मत", say: "KISS-mut", means: "Fate or destiny, the idea that some things in life are meant to be.", books: "Star Crossed and Star Burst"}
+    - {lang: hi, word: "Mantra", script: "मंत्र", say: "MUN-trah", means: "A sacred word or phrase repeated in prayer or meditation. It can also be any words a person repeats to steady their mind, as Jade does.", books: "Star Burst"}
+    - {lang: hi, word: "Moksha", script: "मोक्ष", say: "MOHK-shah", means: "In Hinduism, freedom from the cycle of death and rebirth. A soul is reborn until it reaches salvation, or fulfills its true purpose.", books: "Star Crossed"}
+    - {lang: hi, word: "Namaste", script: "नमस्ते", say: "nuh-muh-STAY", means: "A respectful greeting that means “I bow to you.” It is said with the palms pressed together, often with a small bow.", books: "Star Burst"}
+    - {lang: te, word: "Nani", script: "నాని", say: "NAA-nee", means: "A Telugu term of endearment for a child. It is what Jade’s mom calls her.", books: "Star Crossed and Star Burst"}
+    - {lang: te, word: "Nanna", script: "నాన్న", say: "NAAN-nah", means: "Telugu for dad. It is what Jade calls her father.", books: "Star Crossed and Star Burst"}
+    - {lang: hi, word: "Neela", script: "नीला", say: "NEE-laa", means: "Blue. It is the middle name Jade shares with her brother, Nishith, after their father’s great-grandmother.", books: "Star Crossed and Star Burst"}
+    - {lang: hi, word: "Pasoori", script: "पसूरी", say: "puh-SOO-ree", means: "A Punjabi word for a tangle, difficulty or conflict. It is also the title of a song by Ali Sethi and Shae Gill, and of a chapter in Star Burst.", books: "Star Burst"}
+- id: other
+  title: "Other Terms"
+  intro: "A smaller constellation, for now."
+  words:
+    - {lang: ko, word: "Appa", script: "아빠", say: "AH-ppah", means: "An affectionate word for dad, used by children for their father.", books: "Star Burst"}
+    - {lang: ko, word: "Amma", script: "엄마", say: "UM-mah", means: "An affectionate word for mom. It sounds almost the same in Telugu and means the same thing.", books: "Star Burst"}
+    - {lang: ko, word: "Bich", script: "빛", say: "beet", means: "Light, in the sense of brightness.", books: "Star Burst"}
+    - {lang: ko, word: "Gumiho", script: "구미호", say: "GOO-mee-hoh", means: "A nine-tailed fox from folklore. It has powerful magic and can take human form.", books: "Star Burst"}
+    - {lang: ko, word: "K-pop", script: "케이팝", say: "KAY-pop", means: "A style of pop music known for its idol groups, polished dance routines and devoted fans all over the world.", books: "Star Burst"}
+    - {lang: hi, word: "Nalagye", script: "", say: "NAH-lah-gyeh", means: "A rare connection between two people with magic, whose bond runs deeper than blood.", books: "Star Burst"}

@@ -1,0 +1,48 @@
+---
+title: The Nakshatra series
+permalink: /nakshatra/
+description: Nakshatra is a young adult fantasy trilogy by Aashi Gurijala, rooted in Hindu mythology. Meet Jade and Axel in Star Crossed, Star Burst and Star Fall.
+---
+<section class="head">
+<p class="telugu" lang="te">నక్షత్రం</p>
+<h1 class="silver">Nakshatra</h1>
+<p class="gold">In Telugu, it means star.</p>
+<p class="gold">For Axel and Jade, it means war.</p>
+<p>Three Gods. Two masks. A secret love that will save or end the universe.</p>
+<p>And a long way to fall.</p>
+</section>
+{% for b in site.data.books %}{% assign qs = site.data.quotes | where: "book", b.id %}<section class="band book{% cycle '', ' lilac', ' deep' %}" id="{{ b.id }}">
+{% include jacket.html b=b %}
+<div>
+<h2>{{ b.title }}</h2>
+<p class="status">{{ b.number }}. {{ b.status }}</p>
+{% if b.tagline %}<p class="tag">{{ b.tagline }}</p>{% endif %}
+{% assign sum = site.data.star_crossed.summary %}{% if b.id == "star-crossed" and sum != "" %}{{ sum | markdownify }}{% else %}{% if b.id == "star-crossed" and site.preview %}<div data-blurb hidden></div><div data-standin>{% for s in b.story %}<p>{{ s }}</p>{% endfor %}</div>{% else %}{% for s in b.story %}<p>{{ s }}</p>{% endfor %}{% endif %}{% endif %}
+{% if b.details %}<p class="fine">{{ b.details }}</p>{% endif %}
+{% if b.id == "star-crossed" %}<p><a class="btn" href="{{ '/sample/' | relative_url }}">Read the first two chapters</a></p>{% endif %}
+{% if b.links %}<p class="buy">{% for l in b.links %}<a class="btn" href="{{ l.url }}">{{ l.name }}</a> {% endfor %}</p>{% endif %}
+</div>
+</section>
+{% if qs.size > 0 %}<section class="storm">{% for q in qs %}{% if forloop.first %}{% include quote.html q=q big=true title=b.title %}<div class="wall">{% else %}{% include quote.html q=q title=b.title %}{% endif %}{% endfor %}</div></section>
+{% endif %}{% endfor %}<section class="band deep masks">
+<h2 class="silver">Behind the masks</h2>
+<div class="pair">
+<div class="jade"><button class="alias" type="button" data-name="Jade" data-alt="Voltrix" aria-pressed="false" aria-label="Jade, also known as Voltrix">{% include mask-jade.svg %}<h3 data-letters>Jade</h3></button><p>On paper, Jade is untouchable: the perfect daughter, student, and robot. Her one wish? Break out of her cycle of compliance. A secret destiny and chaotic relationship with a new rival might just do the trick. If only those blue eyes would stop the annoying storm of butterflies in her stomach. Or the ones constantly brewing in her hands.</p></div>
+<div class="axel"><button class="alias" type="button" data-name="Axel" data-alt="Titan" aria-pressed="false" aria-label="Axel, also known as Titan">{% include mask-axel.svg %}<h3 data-letters>Axel</h3></button><p>The Knight name precedes itself, a fact that’s haunted Axel for the majority of his life. A genius and self-made millionaire, he spends his days running from the legacy of a man he swears to never become. But destruction is in his blood. And the rest of his bloodline is coming for the one person that has the power to make it better. The one person he can’t have.</p></div>
+</div>
+<div class="kali">
+<div><button class="alias" type="button" data-name="Kali" data-alt="కలి" aria-pressed="false" aria-label="Kali, కలి in Telugu"><span class="shroud"><canvas aria-hidden="true"></canvas>{% include mask-kali.svg %}<canvas aria-hidden="true"></canvas></span><h3 data-letters>Kali</h3></button><p>They say every great story needs a villain. Kali is the scapegoat of ours, whether he means to be or not. He can bend darkness to his will but is at the mercy of the universe in every conceivable way. The only path forward is to destroy Titan and Voltrix, before they destroy him. Hard to get an A for effort when the fear factor isn’t working as it should. Between sacrifice and murder, there isn’t much redemption left.</p></div>
+<div>{% assign ks = site.data.quotes | where: "character", "kali" %}{% for q in ks %}{% assign kt = q.title | default: "Star Burst" %}{% include quote.html q=q title=kt %}{% endfor %}</div>
+</div>
+<p><a class="btn" href="{{ '/art/' | relative_url }}">See the character art</a></p>
+</section>
+<section class="storm words">
+<h2 class="silver">The language of the stars</h2>
+<p>Every god, weapon and word of love in Nakshatra has a story of its own.</p>
+<p><a class="btn" href="{{ '/glossary/' | relative_url }}">Open the glossary</a></p>
+</section>
+<script src="{{ '/assets/alias.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/smoke.js' | relative_url }}" defer></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Book","name":"Star Crossed","author":{"@type":"Person","name":"Aashi Gurijala"},"isbn":"9798889260615","datePublished":"2024-05","inLanguage":"en","publisher":{"@type":"Organization","name":"Manuscripts Press"},"isPartOf":{"@type":"BookSeries","name":"Nakshatra"},"position":1}
+</script>

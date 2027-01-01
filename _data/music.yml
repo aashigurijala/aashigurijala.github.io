@@ -1,0 +1,103 @@
+# The playlists on the Music page. To fix an artist, change the words in quotes after "artist".
+- id: star-crossed
+  title: Star Crossed
+  number: Book One
+  status: Out now
+  sides:
+    - name: Side A
+      tracks:
+        - {n: 1, song: "Brutal", artist: "Olivia Rodrigo"}
+        - {n: 2, song: "King", artist: "Zayde Wølf"}
+        - {n: 3, song: "Ocean Eyes", artist: "Billie Eilish"}
+        - {n: 4, song: "Adrenaline", artist: "Why Don’t We"}
+        - {n: 5, song: "Lights", artist: "Ellie Goulding"}
+        - {n: 6, song: "Believer", artist: "Imagine Dragons"}
+        - {n: 7, song: "Main Attraction", artist: "Jeremy Renner"}
+        - {n: 8, song: "Born for This", artist: "The Score"}
+        - {n: 9, song: "Unlearn", artist: "Benny Blanco and Gracie Abrams"}
+        - {n: 10, song: "Immortals", artist: "Fall Out Boy"}
+        - {n: 11, song: "Heroes", artist: "Zayde Wølf"}
+        - {n: 12, song: "Lucky Strike", artist: "Maroon 5"}
+        - {n: 13, song: "Don’t Stop the Music", artist: "Rihanna"}
+        - {n: 14, song: "Genius", artist: "LSD, feat. Sia, Diplo and Labrinth"}
+        - {n: 15, song: "Shivers", artist: "Ed Sheeran"}
+        - {n: 16, song: "Weak", artist: "Zack Kindall"}
+        - {n: 17, song: "Shameless", artist: "Camila Cabello"}
+        - {n: 18, song: "Twisted", artist: "MISSIO"}
+    - name: Side B
+      tracks:
+        - {n: 19, song: "Takeaway", artist: "The Chainsmokers and ILLENIUM, feat. Lennon Stella"}
+        - {n: 20, song: "Someone To You", artist: "BANNERS"}
+        - {n: 21, song: "Mercy", artist: "Shawn Mendes"}
+        - {n: 22, song: "Tiebreaker", artist: "The Head and the Heart"}
+        - {n: 23, song: "War of Hearts", artist: "Ruelle"}
+        - {n: 24, song: "Wildest Ones", artist: "Zayde Wølf"}
+        - {n: 25, song: "It’s You", artist: "Ali Gatie"}
+        - {n: 26, song: "Those Eyes", artist: "New West"}
+        - {n: 27, song: "Fire and the Flood", artist: "Vance Joy"}
+        - {n: 28, song: "Secrets", artist: "OneRepublic"}
+        - {n: 29, song: "Easy", artist: "Camila Cabello"}
+        - {n: 30, song: "I Wanna Be Yours", artist: "Arctic Monkeys"}
+        - {n: 31, song: "Power over Me", artist: "Dermot Kennedy"}
+        - {n: 32, song: "Starving", artist: "Hailee Steinfeld and Grey, feat. Zedd"}
+        - {n: 33, song: "Killer", artist: "Valerie Broussard"}
+        - {n: 34, song: "Hold on", artist: "Chord Overstreet"}
+        - {n: 35, song: "Legend", artist: "The Score"}
+        - {n: 36, song: "Wait on Me", artist: "Rixton"}
+- id: star-burst
+  title: Star Burst
+  number: Book Two
+  status: Coming Fall 2027
+  sides:
+    - name: Side A
+      tracks:
+        - {n: 1, song: "Made to Break", artist: "Allegra Jordyn"}
+        - {n: 2, song: "Dead Flowers", artist: "Annabel"}
+        - {n: 3, song: "Mess it Up", artist: "Gracie Abrams"}
+        - {n: 4, song: "About Love", artist: "MARINA"}
+        - {n: 5, song: "Porch Light", artist: "Noah Kahan"}
+        - {n: 6, song: "Rise", artist: "Solé"}
+        - {n: 7, song: "Love in the Dark", artist: "Adele"}
+        - {n: 8, song: "Can’t Be Tamed", artist: "Miley Cyrus"}
+        - {n: 9, song: "The Wind", artist: "John Michael Howell"}
+        - {n: 10, song: "You Can’t Stop This", artist: "Alex Warren"}
+        - {n: 11, song: "Legendary Lovers", artist: "Katy Perry"}
+        - {n: 12, song: "Lover of Mine", artist: "5 Seconds of Summer"}
+        - {n: 13, song: "Colors", artist: "Halsey"}
+        - {n: 14, song: "Afraid of the Dark", artist: "EZI"}
+        - {n: 15, song: "Wrong", artist: "Chris Grey"}
+        - {n: 16, song: "Constellations", artist: "Jade LeMac"}
+        - {n: 17, song: "Hope is a Scary Thing", artist: "Carol Ades"}
+        - {n: 18, song: "Rose Colored Eyes", artist: "Emyrson Flora"}
+        - {n: 19, song: "Centuries", artist: "Fall Out Boy"}
+        - {n: 20, song: "Legends Never Die", artist: "League of Legends and Against the Current"}
+        - {n: 21, song: "Lion", artist: "Saint Mesa"}
+        - {n: 22, song: "Slow Burn", artist: "Sadie Jean"}
+        - {n: 23, song: "Game of Survival", artist: "Ruelle"}
+        - {n: 24, song: "Fine Place to Die", artist: "Alex Warren"}
+    - name: Side B
+      tracks:
+        - {n: 25, song: "Missing Piece", artist: "John Michael Howell"}
+        - {n: 26, song: "Never Know", artist: "Discrete and Maria Mathea"}
+        - {n: 27, song: "Smoke and Fire", artist: "Sabrina Carpenter"}
+        - {n: 28, song: "Never Forget You", artist: "Zara Larsson and MNEK"}
+        - {n: 29, song: "There’s No Way", artist: "Lauv, feat. Julia Michaels"}
+        - {n: 30, song: "Can I Have This Dance?", artist: "Zac Efron and Vanessa Hudgens"}
+        - {n: 31, song: "Red", artist: "Taylor Swift"}
+        - {n: 32, song: "Small Doses", artist: "Bebe Rexha"}
+        - {n: 33, song: "Jaded", artist: "Fordo"}
+        - {n: 34, song: "Pasoori", artist: "Ali Sethi and Shae Gill"}
+        - {n: 35, song: "Cosmic Love", artist: "Florence + the Machine"}
+        - {n: 36, song: "Wide Awake", artist: "Katy Perry"}
+        - {n: 37, song: "Rewrite the Stars", artist: "Zac Efron and Zendaya"}
+        - {n: 38, song: "Easy", artist: "Camila Cabello"}
+        - {n: 39, song: "Mine", artist: "Taylor Swift"}
+        - {n: 40, song: "Addicted", artist: "Haley Joelle"}
+        - {n: 41, song: "Wish Now", artist: "Star Darlings"}
+        - {n: 42, song: "Love Me Like You Do", artist: "Ellie Goulding"}
+        - {n: 43, song: "Right Now", artist: "One Direction"}
+        - {n: 44, song: "Rule the World", artist: "Zayde Wølf"}
+        - {n: 45, song: "Breathing Oxygen", artist: "Zayde Wølf"}
+        - {n: 46, song: "Royalty", artist: "Egzod and Maestro Chives, feat. Neoni"}
+        - {n: 47, song: "Infinity", artist: "Jaymes Young"}
+        - {n: 48, song: "Silver Spoon", artist: "Erin LeCount"}

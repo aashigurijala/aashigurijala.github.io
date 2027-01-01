@@ -1,0 +1,11 @@
+Upload character art here (JPG, PNG, WebP or GIF). Every picture is framed for you.
+
+The file name sets the nameplates and the book section. Use dashes for spaces
+and two dashes between the parts:
+  2--Voltrix--Star-Burst.jpg           Voltrix, in the Star Burst section
+  4--Kali-and-Jade--Star-Burst.jpg     Kali and Jade, in the Star Burst section
+The number sets the order. In each section, single portraits come before pairs.
+List the characters from left to right, joined with "and".
+
+To mark a piece as inspired by existing artwork, start the name with a number and end it with --Star, like this:
+2--Voltrix--Star-Burst--Star.jpg

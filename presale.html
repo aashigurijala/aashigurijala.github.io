@@ -1,0 +1,16 @@
+---
+title: Presale
+permalink: /presale/
+description: Presale news for Star Burst, Book Two of the Nakshatra series by Aashi Gurijala.
+---
+{% assign p = site.data.presale %}{% assign b = site.data.books | where: "id", "star-burst" | first %}<section class="head soon"{% if p.open and p.link != "" %} data-presale="open"{% endif %}>
+<div class="glowbook">{% include jacket.html b=b %}</div>
+<div>
+<p class="gold">Presale</p>
+{% if p.open and p.link != "" %}<h1 class="silver">It’s here!</h1>
+<p>{{ p.message }}</p>
+<p><a class="btn" href="{{ p.link }}">{{ p.button }}</a></p>
+{% else %}<h1 class="silver">Coming soon!</h1>
+<p><a class="btn" href="{{ '/blog/upcoming-news/' | relative_url }}#launch-list">Tell me when it launches</a></p>
+{% endif %}</div>
+</section>

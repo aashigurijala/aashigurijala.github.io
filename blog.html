@@ -1,0 +1,12 @@
+---
+title: Blog
+permalink: /blog/
+description: News, notes and behind-the-scenes posts from author Aashi Gurijala.
+---
+<section class="head">
+<h1 class="silver">Blog</h1>
+<p>Book news, somewhat baked thoughts on topics of life, and general updates to watch out for.</p>
+</section>
+<section class="band list">
+{% for p in site.posts %}<a class="row" href="{{ p.url | relative_url }}"><strong>{{ p.title }}</strong><span>{{ p.date | date: "%B %-d, %Y at %-I:%M %p" }} ET</span><p>{{ p.excerpt | strip_html | truncatewords: 34 }}</p></a>
+{% endfor %}</section>
