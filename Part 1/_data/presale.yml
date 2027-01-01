@@ -1,7 +1,0 @@
-# The Presale page. When the presale starts: paste the store link, change "open" to true and save.
-# The page switches over, and everyone on your launch list gets the email below, once.
-open: false
-link: ""
-button: "Preorder Star Burst"
-subject: "The Star Burst presale is open!"
-message: "It’s here! You asked to be the first to know, so here it is: you can order Star Burst right now. Thank you for waiting for Jade and Axel with me."
