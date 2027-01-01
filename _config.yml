@@ -5,7 +5,7 @@ description: Official site of Aashi Gurijala, author of Nakshatra, a young adult
 email: ""        # e.g. "hello@example.com" (public once added)
 contact_key: "" # your Web3Forms access key, turns on the contact form
 disqus: ""       # your Disqus shortname, turns on comments and reactions
-buttondown: ""   writingjadeknight
+buttondown: "writingjadeknight"   
 goatcounter: "" # your GoatCounter code, turns on the visitor counter
 instagram: "https://www.instagram.com/writingjadeknight/"
 tiktok: "https://www.tiktok.com/@writingjadeknight"
