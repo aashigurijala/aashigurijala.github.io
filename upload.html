@@ -1,29 +1,47 @@
 ---
-title: Upload a piece
+title: Author login
 permalink: /upload/
 sitemap: false
 noindex: true
 ---
 <section class="head">
-<h1 class="silver">Upload a piece</h1>
-<p>For Aashi only. Each piece goes on the blog with the date and time you post it.</p>
+<h1 class="silver" id="uphead">Author login</h1>
+<p id="upsub">This page is locked. Only Aashi can sign in.</p>
 </section>
 <section class="band">
+<form class="compose" id="gate">
+<input type="text" name="username" autocomplete="username" value="author" hidden>
+<label for="token">Password</label><input id="token" type="password" autocomplete="current-password" required>
+<p class="fine">Your password is your GitHub access token.</p>
+<button class="btn" id="enter">Sign in</button>
+<p class="say2" id="gatemsg" role="status"></p>
+</form>
+<div id="desk" hidden>
 <form class="compose" id="compose">
 <label for="pfile">Choose a Word or text file</label><input id="pfile" type="file" accept=".docx,.txt,.md">
 <label for="ptitle">Title</label><input id="ptitle" maxlength="200" required>
 <label for="pbody">Your piece</label><textarea id="pbody" required></textarea>
 <p class="fine">*One star* makes italics and **two stars** make bold.</p>
-<label for="token">GitHub access token</label><input id="token" type="password" autocomplete="current-password" required>
 <button class="btn" id="publish">Post it</button>
 <p class="say2" id="postmsg" role="status"></p>
 </form>
-<p>To edit or delete something you’ve already posted, use <a href="{{ '/write/' | relative_url }}">the full editor</a>.</p>
+<p>To edit or delete something you’ve already posted, use <a href="{{ '/write/' | relative_url }}">the full editor</a>. It asks for the same password.</p>
+<button class="btn" type="button" id="leave">Sign out</button>
+</div>
 </section>
 <script src="{{ '/assets/piece.js' | relative_url }}"></script>
 <script>{
 const $=i=>document.getElementById(i),msg=$('postmsg'),host=location.hostname;
 const repo={{ site.github.repository_nwo | default: site.repository | default: "" | jsonify }}||(host.endsWith('.github.io')?host.split('.')[0]+'/'+host:'');
+let key='';
+$('gate').onsubmit=async ev=>{ev.preventDefault();const b=$('enter'),m=$('gatemsg'),t=$('token').value.trim();if(!t)return;
+  if(!repo){m.textContent='This works once the site is online at its GitHub address.';return}
+  b.disabled=true;m.textContent='Checking…';
+  try{const r=await fetch('https://api.github.com/repos/'+repo,{cache:'no-store',headers:{Authorization:'Bearer '+t,Accept:'application/vnd.github+json'}}),d=r.ok?await r.json():null;
+    if(d?.permissions?.push){key=t;$('token').value='';m.textContent='';$('gate').hidden=true;$('desk').hidden=false;$('uphead').textContent='Upload a piece';$('upsub').textContent='Each piece goes on the blog with the date and time you post it.';$('ptitle').focus()}
+    else m.textContent=r.status===403&&r.headers.get('x-ratelimit-remaining')==='0'?'Too many tries. Wait an hour and try again.':r.ok||r.status===401||r.status===403||r.status===404?'That password didn’t work.':'GitHub isn’t answering right now. Try again in a moment.'}
+  catch{m.textContent='You seem to be offline. Try again in a moment.'}b.disabled=false};
+$('leave').onclick=()=>location.reload();
 Piece.pick($('pfile'),$('ptitle'),$('pbody'),msg,{{ '/assets/mammoth.js' | relative_url | jsonify }});
 // Keeps ordinary prose from being read as formatting
 const tidy=t=>t.replace(/\r/g,'').split(/\n\s*\n/).map(b=>b.trim()).filter(Boolean).map(b=>b==='***'?b:b.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/([|`$\[\]])/g,'\\$1').split('\n').map((l,i,all)=>{l=l.trim().replace(/^([>+=:])/,'\\$1');return all.length>1?l:l.replace(/^(\d+)\.(?=\s)/,'$1\\.').replace(/^-(?=\s)/,'\\-')}).join('  \n')).join('\n\n').replace(/\{(?=[%\{])/g,'&#123;');
@@ -34,7 +52,7 @@ $('compose').onsubmit=async ev=>{ev.preventDefault();const b=$('publish'),title=
   const day=`${p.year}-${p.month}-${p.day}`,slug=title.normalize('NFKD').toLowerCase().replace(/[’']|[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,60)||'piece-'+now.getTime();
   const text=`---\ntitle: ${JSON.stringify(title)}\ndate: ${day} ${p.hour}:${p.minute}:${p.second} ${p.timeZoneName.slice(3).replace(':','')||'+0000'}\n---\n\n${tidy(body)}\n`;
   const bytes=new TextEncoder().encode(text);let bin='';for(const x of bytes)bin+=String.fromCharCode(x);
-  try{const r=await fetch(`https://api.github.com/repos/${repo}/contents/_posts/${day}-${slug}.md`,{method:'PUT',headers:{Authorization:'Bearer '+$('token').value.trim(),Accept:'application/vnd.github+json'},body:JSON.stringify({message:'Post: '+title,content:btoa(bin)})});
+  try{const r=await fetch(`https://api.github.com/repos/${repo}/contents/_posts/${day}-${slug}.md`,{method:'PUT',headers:{Authorization:'Bearer '+key,Accept:'application/vnd.github+json'},body:JSON.stringify({message:'Post: '+title,content:btoa(bin)})});
     if(r.ok){$('ptitle').value=$('pbody').value='';msg.textContent='Posted. It will appear on your blog in a few minutes.'}
     else msg.textContent=r.status===401?'That token didn’t work. Copy it again, or make a new one if it has expired.':r.status===403||r.status===404?'That token can’t add posts. Give it Contents: Read and write for this site.':r.status===422||r.status===409?'You already posted a piece with this title today. Change the title and try again.':'That didn’t post. Your piece is still here, so try again in a moment.'}
   catch{msg.textContent='You seem to be offline. Your piece is still here, so try again in a moment.'}b.disabled=false}
