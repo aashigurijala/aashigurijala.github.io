@@ -1,0 +1,41 @@
+---
+title: Upload a piece
+permalink: /upload/
+sitemap: false
+noindex: true
+---
+<section class="head">
+<h1 class="silver">Upload a piece</h1>
+<p>For Aashi only. Each piece goes on the blog with the date and time you post it.</p>
+</section>
+<section class="band">
+<form class="compose" id="compose">
+<label for="pfile">Choose a Word or text file</label><input id="pfile" type="file" accept=".docx,.txt,.md">
+<label for="ptitle">Title</label><input id="ptitle" maxlength="200" required>
+<label for="pbody">Your piece</label><textarea id="pbody" required></textarea>
+<p class="fine">*One star* makes italics and **two stars** make bold.</p>
+<label for="token">GitHub access token</label><input id="token" type="password" autocomplete="current-password" required>
+<button class="btn" id="publish">Post it</button>
+<p class="say2" id="postmsg" role="status"></p>
+</form>
+<p>To edit or delete something you’ve already posted, use <a href="{{ '/write/' | relative_url }}">the full editor</a>.</p>
+</section>
+<script src="{{ '/assets/piece.js' | relative_url }}"></script>
+<script>{
+const $=i=>document.getElementById(i),msg=$('postmsg'),host=location.hostname;
+const repo={{ site.github.repository_nwo | default: site.repository | default: "" | jsonify }}||(host.endsWith('.github.io')?host.split('.')[0]+'/'+host:'');
+Piece.pick($('pfile'),$('ptitle'),$('pbody'),msg,{{ '/assets/mammoth.js' | relative_url | jsonify }});
+// Keeps ordinary prose from being read as formatting
+const tidy=t=>t.replace(/\r/g,'').split(/\n\s*\n/).map(b=>b.trim()).filter(Boolean).map(b=>b==='***'?b:b.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/([|`$\[\]])/g,'\\$1').split('\n').map((l,i,all)=>{l=l.trim().replace(/^([>+=:])/,'\\$1');return all.length>1?l:l.replace(/^(\d+)\.(?=\s)/,'$1\\.').replace(/^-(?=\s)/,'\\-')}).join('  \n')).join('\n\n').replace(/\{(?=[%\{])/g,'&#123;');
+$('compose').onsubmit=async ev=>{ev.preventDefault();const b=$('publish'),title=$('ptitle').value.trim(),body=$('pbody').value.trim();if(!title||!body)return;
+  if(!repo){msg.textContent='This works once the site is online at its GitHub address.';return}
+  b.disabled=true;msg.textContent='Posting…';
+  const now=new Date(),p=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',hourCycle:'h23',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit',timeZoneName:'longOffset'}).formatToParts(now).map(x=>[x.type,x.value]));
+  const day=`${p.year}-${p.month}-${p.day}`,slug=title.normalize('NFKD').toLowerCase().replace(/[’']|[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,60)||'piece-'+now.getTime();
+  const text=`---\ntitle: ${JSON.stringify(title)}\ndate: ${day} ${p.hour}:${p.minute}:${p.second} ${p.timeZoneName.slice(3).replace(':','')||'+0000'}\n---\n\n${tidy(body)}\n`;
+  const bytes=new TextEncoder().encode(text);let bin='';for(const x of bytes)bin+=String.fromCharCode(x);
+  try{const r=await fetch(`https://api.github.com/repos/${repo}/contents/_posts/${day}-${slug}.md`,{method:'PUT',headers:{Authorization:'Bearer '+$('token').value.trim(),Accept:'application/vnd.github+json'},body:JSON.stringify({message:'Post: '+title,content:btoa(bin)})});
+    if(r.ok){$('ptitle').value=$('pbody').value='';msg.textContent='Posted. It will appear on your blog in a few minutes.'}
+    else msg.textContent=r.status===401?'That token didn’t work. Copy it again, or make a new one if it has expired.':r.status===403||r.status===404?'That token can’t add posts. Give it Contents: Read and write for this site.':r.status===422||r.status===409?'You already posted a piece with this title today. Change the title and try again.':'That didn’t post. Your piece is still here, so try again in a moment.'}
+  catch{msg.textContent='You seem to be offline. Your piece is still here, so try again in a moment.'}b.disabled=false}
+}</script>

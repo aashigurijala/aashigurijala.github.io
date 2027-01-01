@@ -1,0 +1,41 @@
+# ---- Edit these lines whenever you like ----
+title: Aashi Gurijala
+tagline: Author of the Nakshatra series
+description: Official site of Aashi Gurijala, author of Nakshatra, a young adult fantasy series rooted in Hindu mythology. Books, character art, published works and blog.
+email: ""        # e.g. "hello@example.com" (public once added)
+contact_key: "" # your Web3Forms access key, turns on the contact form
+disqus: ""       # your Disqus shortname, turns on comments and reactions
+buttondown: ""   # your Buttondown username, turns on the launch list
+goatcounter: "" # your GoatCounter code, turns on the visitor counter
+instagram: "https://www.instagram.com/writingjadeknight/"
+tiktok: "https://www.tiktok.com/@writingjadeknight"
+linkedin: "https://www.linkedin.com/in/aashi-gurijala-4837a11b8"
+goodreads: "https://www.goodreads.com/author/show/19942085.Aashi_Gurijala"
+
+# Google Search Console gives you a code. Paste it between the quotes.
+webmaster_verifications:
+  google: ""
+
+# If you buy a domain, remove the # below and put it here.
+# url: "https://www.yourdomain.com"
+
+# ---- You can leave everything below alone ----
+author:
+  name: Aashi Gurijala
+social:
+  name: Aashi Gurijala
+  links:
+    - https://www.instagram.com/writingjadeknight/
+    - https://www.tiktok.com/@writingjadeknight
+    - https://www.linkedin.com/in/aashi-gurijala-4837a11b8
+    - https://www.goodreads.com/author/show/19942085.Aashi_Gurijala
+lang: en-US
+timezone: America/New_York
+permalink: /blog/:title/
+plugins: [jekyll-seo-tag, jekyll-sitemap, jekyll-feed]
+defaults:
+  - scope: {path: "", type: posts}
+    values: {layout: piece, back: /blog/, back_name: All blog posts}
+  - scope: {path: "", type: pages}
+    values: {layout: default}
+exclude: [README.md]

@@ -1,0 +1,13 @@
+---
+layout: default
+---
+<article class="piece">
+<a class="back" href="{{ page.back | relative_url }}">{{ page.back_name }}</a>
+<h1>{{ page.title }}</h1>
+<p class="meta">{{ page.date | date: "%B %-d, %Y" }}{% if page.collection == "posts" %} at {{ page.date | date: "%-I:%M %p" }} ET{% endif %}{% if page.where %}, first published in {{ page.where }}{% endif %}</p>
+{{ content }}
+{% if page.signup %}{% include signup.html %}{% endif %}
+{% if page.link %}<p><a class="btn" href="{{ page.link }}">Read the full piece{% if page.where %} in {{ page.where }}{% endif %}</a></p>{% endif %}
+</article>
+{% if page.collection == "posts" and site.disqus != "" %}<section class="talk"><h2>Comments</h2><div id="disqus_thread"></div>
+<script>var disqus_config=function(){this.page.url={{ page.url | absolute_url | jsonify }};this.page.identifier={{ page.id | jsonify }}};(function(){var s=document.createElement("script");s.src="https://{{ site.disqus }}.disqus.com/embed.js";s.setAttribute("data-timestamp",+new Date());document.body.appendChild(s)})()</script></section>{% endif %}

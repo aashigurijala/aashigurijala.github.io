@@ -1,0 +1,12 @@
+- id: three-fifths
+  title: Three Fifths
+  status: Book One. Published June 2018
+  text: "Crystal seemed like a regular teenage girl, despite her abnormal intelligence. However, one day everything changes when she develops painful headaches that lead to her immediate hospitalization. She sets off on a journey to discover the secrets of her powerful brain, one full of treachery and horror. Will she survive, or is her brain not up to the task?"
+  versions:
+    - {id: three-fifths, title: "Three Fifths, version 1", name: Version 1, format: Kindle, url: "https://www.amazon.com/Three-Fifths-Birth-Rebirth-Book-ebook/dp/B07DZS1Q31"}
+    - {id: three-fifths-2, title: "Three Fifths, version 2", name: Version 2, format: Paperback, url: "https://www.amazon.com/Three-Fifths-Birth-Rebirth-Gurijala/dp/1983265713"}
+- id: golden
+  title: Golden
+  status: Book Two. Published July 2020
+  text: "In a world full of powerful and magnificent mutants, Phoenix Shade always thought she was an unspectacular young girl, something she very much enjoyed being despite her gifted family. But all of that changes when she discovers the truth about her amazing powers and the burden of her fate. Will she make the right choices or wind up being the reason for civilization’s destruction? Just remember, there are two sides to every story and two faces behind every crown."
+  url: "https://www.amazon.com/Golden-Birth-Rebirth-Aashi-Gurijala/dp/B08DC1P4KL"
