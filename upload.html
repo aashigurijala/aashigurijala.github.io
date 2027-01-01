@@ -4,18 +4,47 @@ permalink: /upload/
 sitemap: false
 noindex: true
 ---
+<style>
+.vault{padding-block:clamp(40px,5vw,72px)}
+.bookwrap{position:relative;width:min(420px,100%);margin:0 auto;perspective:1800px}
+.bkcover{position:relative;aspect-ratio:420/580;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:0 clamp(40px,13%,58px) 46px;border-radius:6px 16px 16px 6px;transform-origin:0 50%;background:linear-gradient(90deg,#0b0320b0 0 3%,#ffffff22 4.500%,#0000 8%),radial-gradient(circle at 50% 38%,#7a4fd6,#0000 52%),linear-gradient(145deg,#17408f,#3a1a80 42%,#4a1670 62%,#a3243f);box-shadow:0 0 0 1px #ffffff25,0 0 80px #8f6cff70,0 30px 60px #0b0320d0;backface-visibility:hidden}
+.under{position:absolute;inset:7px -9px -7px 6px;border-radius:4px 12px 12px 4px;background:repeating-linear-gradient(90deg,#fff7e6 0 2px,#e2cd9c 2px 3px);box-shadow:0 30px 50px #0b0320b0}
+.under::after{content:"";position:absolute;inset:0 9px 7px 0;border-radius:inherit;background:radial-gradient(ellipse at 50% 42%,#fff 8%,#ffe9a8 30%,#f5e7c9 70%)}
+.bkgilt{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:#f0c766;stroke-width:2;pointer-events:none}.bkgilt .f{fill:#f0c766;stroke:none}
+.halo{fill:#ffcf5a30;stroke:none;animation:halo 3.600s ease-in-out infinite alternate;transform-origin:210px 222px}@keyframes halo{from{transform:scale(.85);opacity:.5}to{transform:scale(1.15);opacity:1}}
+.shackle{stroke-width:9;stroke:#ffe3a0;stroke-linecap:round;transition:transform .35s}.hole{fill:#24104c;stroke:none}.star1{filter:drop-shadow(0 0 8px #ffcf5a)}
+.bkcover h2{position:absolute;top:12%;left:0;right:0;margin:0;text-align:center;font:700 clamp(21px,6vw,27px)/1.2 var(--d);color:#ffe3a0;text-shadow:0 2px 6px #0b0320}
+.spell{position:relative;width:100%;text-align:center}.spell label{display:block;color:#fff;margin-bottom:6px}.spell input{text-align:center;background:#fffaf0;border:2px solid #f0c766;border-radius:99px;margin-bottom:12px}.spell input::placeholder{color:#6a5590;font-style:italic;opacity:1}
+.spell .btn{background:#ffcf5a;color:#24104c;border:0;border-radius:99px;padding-inline:26px}.spell .say2{color:#fff;margin:8px 0 0;min-height:1.500em;max-width:none}
+.hint{position:relative;text-align:center;color:#e8dcf8;max-width:none;margin:38px 0 0}
+.no .bkcover{animation:no .45s}@keyframes no{20%,60%{transform:translateX(-9px)}40%,80%{transform:translateX(9px)}}
+.opening .shackle{transform:translateY(-16px) rotate(24deg);transform-origin:234px 200px}.opening .bkcover{animation:open 1s .5s cubic-bezier(.5,0,.3,1) both}@keyframes open{to{transform:rotateY(-120deg);opacity:.2}}
+.opening .under::after{animation:lit 1.400s both}@keyframes lit{to{box-shadow:0 0 130px 40px #ffe9a8}}
+#desk{position:relative;max-width:860px;margin:0 auto;padding:clamp(26px,5vw,56px);color:var(--ink);border-radius:8px;background:radial-gradient(ellipse at 50% 30%,#fffaf0 60%,#f5e7c9);box-shadow:0 0 0 9px #e2cd9c,0 0 0 18px #3a1a80,0 0 90px #ffe9a870;animation:rise .5s both}#desk[hidden],.bookwrap[hidden],.hint[hidden]{display:none}@keyframes rise{from{opacity:0;transform:scale(.97)}}
+#desk a{color:var(--grape)}#desk label{color:var(--ink)}#desk .fine,#desk .say2{color:var(--soft)}
+@media(max-width:480px){.bkcover{padding-bottom:20px}.spell .say2{margin-top:4px}.spell label{margin-bottom:2px}}
+@media(prefers-reduced-motion:reduce){.halo,.no .bkcover,#desk{animation:none}}
+</style>
 <section class="head">
 <h1 class="silver" id="uphead">Author login</h1>
-<p id="upsub">This page is locked. Only Aashi can sign in.</p>
+<p id="upsub">Some books only open for the one who wrote them.</p>
 </section>
-<section class="band">
-<form class="compose" id="gate">
+<section class="band deep reading vault">
+<svg class="stars orbit" viewBox="0 0 1200 1180" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M40 140L118 261L70 444L156 578M1160 124L1088 273L1144 416L1062 544M58 870L132 994L238 1096M1140 851L1070 988L968 1093"/><path class="star t0" transform="translate(40 140) scale(0.55)" d="M0-16Q2-2 16 0Q2 2 0 16Q-2 2-16 0Q-2-2 0-16Z"/><path class="star t1" transform="translate(118 261) scale(0.77)" d="M0-16Q2-2 16 0Q2 2 0 16Q-2 2-16 0Q-2-2 0-16Z"/><path class="star t2" transform="translate(70 444) scale(0.99)" d="M0-16Q2-2 16 0Q2 2 0 16Q-2 2-16 0Q-2-2 0-16Z"/><path class="star t3" transform="translate(156 578) scale(0.55)" d="M0-16Q2-2 16 0Q2 2 0 16Q-2 2-16 0Q-2-2 0-16Z"/><path class="star t0" transform="translate(1160 124) scale(0.77)" d="M0-16Q2-2 16 0Q2 2 0 16Q-2 2-16 0Q-2-2 0-16Z"/><path class="star t1" transform="translate(1088 273) scale(0.99)" d="M0-16Q2-2 16 0Q2 2 0 16Q-2 2-16 0Q-2-2 0-16Z"/><path class="star t2" transform="translate(1144 416) scale(0.55)" d="M0-16Q2-2 16 0Q2 2 0 16Q-2 2-16 0Q-2-2 0-16Z"/><path class="star t3" transform="translate(1062 544) scale(0.77)" d="M0-16Q2-2 16 0Q2 2 0 16Q-2 2-16 0Q-2-2 0-16Z"/><path class="star t0" transform="translate(58 870) scale(0.99)" d="M0-16Q2-2 16 0Q2 2 0 16Q-2 2-16 0Q-2-2 0-16Z"/><path class="star t1" transform="translate(132 994) scale(0.55)" d="M0-16Q2-2 16 0Q2 2 0 16Q-2 2-16 0Q-2-2 0-16Z"/><path class="star t2" transform="translate(238 1096) scale(0.77)" d="M0-16Q2-2 16 0Q2 2 0 16Q-2 2-16 0Q-2-2 0-16Z"/><path class="star t3" transform="translate(1140 851) scale(0.99)" d="M0-16Q2-2 16 0Q2 2 0 16Q-2 2-16 0Q-2-2 0-16Z"/><path class="star t0" transform="translate(1070 988) scale(0.55)" d="M0-16Q2-2 16 0Q2 2 0 16Q-2 2-16 0Q-2-2 0-16Z"/><path class="star t1" transform="translate(968 1093) scale(0.77)" d="M0-16Q2-2 16 0Q2 2 0 16Q-2 2-16 0Q-2-2 0-16Z"/><path class="star t2" transform="translate(24 683) scale(0.99)" d="M0-16Q2-2 16 0Q2 2 0 16Q-2 2-16 0Q-2-2 0-16Z"/><path class="star t3" transform="translate(1184 668) scale(0.55)" d="M0-16Q2-2 16 0Q2 2 0 16Q-2 2-16 0Q-2-2 0-16Z"/><path class="star t0" transform="translate(420 47) scale(0.77)" d="M0-16Q2-2 16 0Q2 2 0 16Q-2 2-16 0Q-2-2 0-16Z"/><path class="star t1" transform="translate(760 40) scale(0.99)" d="M0-16Q2-2 16 0Q2 2 0 16Q-2 2-16 0Q-2-2 0-16Z"/><path class="star t2" transform="translate(560 1140) scale(0.55)" d="M0-16Q2-2 16 0Q2 2 0 16Q-2 2-16 0Q-2-2 0-16Z"/></svg>
+<div class="bookwrap" id="lock"><div class="under" aria-hidden="true"></div>
+<form class="bkcover" id="gate">
+<svg class="bkgilt" viewBox="0 0 420 580" aria-hidden="true">
+<g><path d="M14 92V30Q14 14 30 14H92M28 78V44Q28 28 44 28H78M28 28L46 46"/><path class="f" transform="translate(54 54) scale(.55)" d="M0-16Q2-2 16 0Q2 2 0 16Q-2 2-16 0Q-2-2 0-16Z"/></g><g transform="translate(420 0) scale(-1 1)"><path d="M14 92V30Q14 14 30 14H92M28 78V44Q28 28 44 28H78M28 28L46 46"/><path class="f" transform="translate(54 54) scale(.55)" d="M0-16Q2-2 16 0Q2 2 0 16Q-2 2-16 0Q-2-2 0-16Z"/></g><g transform="translate(0 580) scale(1 -1)"><path d="M14 92V30Q14 14 30 14H92M28 78V44Q28 28 44 28H78M28 28L46 46"/><path class="f" transform="translate(54 54) scale(.55)" d="M0-16Q2-2 16 0Q2 2 0 16Q-2 2-16 0Q-2-2 0-16Z"/></g><g transform="translate(420 580) scale(-1 -1)"><path d="M14 92V30Q14 14 30 14H92M28 78V44Q28 28 44 28H78M28 28L46 46"/><path class="f" transform="translate(54 54) scale(.55)" d="M0-16Q2-2 16 0Q2 2 0 16Q-2 2-16 0Q-2-2 0-16Z"/></g>
+<path d="M110 14H310M110 566H310M14 110V470M406 110V470"/>
+<g class="lk" transform="translate(38 20) scale(.82)"><circle class="halo" cx="210" cy="222" r="78"/><circle cx="210" cy="222" r="66" stroke-dasharray="1 9" stroke-linecap="round"/><path class="shackle" d="M186 200V172a24 24 0 0 1 48 0V200"/><path class="f star1" transform="translate(210 226) scale(3.5)" d="M0-16Q2-2 16 0Q2 2 0 16Q-2 2-16 0Q-2-2 0-16Z"/><path class="hole" d="M210 213a8 8 0 0 1 4.500 14.600L218 241H202L205.500 227.600A8 8 0 0 1 210 213Z"/></g>
+</svg>
+<h2>The Book of Aashi</h2>
 <input type="text" name="username" autocomplete="username" value="author" hidden>
-<label for="token">Password</label><input id="token" type="password" autocomplete="current-password" required>
-<p class="fine">Your password is your GitHub access token.</p>
-<button class="btn" id="enter">Sign in</button>
-<p class="say2" id="gatemsg" role="status"></p>
-</form>
+<div class="spell"><label for="token">Password</label><input id="token" type="password" autocomplete="current-password" placeholder="Whisper the spell" required>
+<button class="btn" id="enter">Open the book</button>
+<p class="say2" id="gatemsg" role="status"></p></div>
+</form></div>
+<p class="hint" id="hint">Your password is your GitHub access token.</p>
 <div id="desk" hidden>
 <form class="compose" id="compose">
 <label for="pfile">Choose a Word or text file</label><input id="pfile" type="file" accept=".docx,.txt,.md">
@@ -25,7 +54,6 @@ noindex: true
 <button class="btn" id="publish">Post it</button>
 <p class="say2" id="postmsg" role="status"></p>
 </form>
-<p>To edit or delete something you’ve already posted, use <a href="{{ '/write/' | relative_url }}">the full editor</a>. It asks for the same password.</p>
 <button class="btn" type="button" id="leave">Sign out</button>
 </div>
 </section>
@@ -38,9 +66,10 @@ $('gate').onsubmit=async ev=>{ev.preventDefault();const b=$('enter'),m=$('gatems
   if(!repo){m.textContent='This works once the site is online at its GitHub address.';return}
   b.disabled=true;m.textContent='Checking…';
   try{const r=await fetch('https://api.github.com/repos/'+repo,{cache:'no-store',headers:{Authorization:'Bearer '+t,Accept:'application/vnd.github+json'}}),d=r.ok?await r.json():null;
-    if(d?.permissions?.push){key=t;$('token').value='';m.textContent='';$('gate').hidden=true;$('desk').hidden=false;$('uphead').textContent='Upload a piece';$('upsub').textContent='Each piece goes on the blog with the date and time you post it.';$('ptitle').focus()}
-    else m.textContent=r.status===403&&r.headers.get('x-ratelimit-remaining')==='0'?'Too many tries. Wait an hour and try again.':r.ok||r.status===401||r.status===403||r.status===404?'That password didn’t work.':'GitHub isn’t answering right now. Try again in a moment.'}
-  catch{m.textContent='You seem to be offline. Try again in a moment.'}b.disabled=false};
+    if(d?.permissions?.push){key=t;$('token').value='';m.textContent='';const open=()=>{$('lock').hidden=$('hint').hidden=true;$('desk').hidden=false;$('uphead').textContent='Welcome back';$('upsub').textContent='Each piece goes on the blog with the date and time you post it.';$('ptitle').focus()};
+      if(matchMedia('(prefers-reduced-motion:reduce)').matches)open();else{$('lock').classList.add('opening');setTimeout(open,1500)}}
+    else m.textContent=r.status===403&&r.headers.get('x-ratelimit-remaining')==='0'?'Too many tries. Wait an hour and try again.':r.ok||r.status===401||r.status===403||r.status===404?'That’s not the spell. Try again.':'GitHub isn’t answering right now. Try again in a moment.'}
+  catch{m.textContent='You seem to be offline. Try again in a moment.'}b.disabled=!!key;if(!key){$('lock').classList.remove('no');void $('lock').offsetWidth;$('lock').classList.add('no')}};
 $('leave').onclick=()=>location.reload();
 Piece.pick($('pfile'),$('ptitle'),$('pbody'),msg,{{ '/assets/mammoth.js' | relative_url | jsonify }});
 // Keeps ordinary prose from being read as formatting
